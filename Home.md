@@ -1,6 +1,17 @@
-echo "# DeepSoccer" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git remote add origin https://github.com/Merlin69/DeepSoccer.git
-git push -u origin master
+Goal IN FINE ->  Faire un regresseur sur plusieurs modèles 
+
+Le "elosplit" est-il compris dans le multidimElo ? Les coder quand meme ?
+
+Modèles :
+
+EloSTDBasic \n
+EloSTD (Current)
+EloSplit ? / EloMultiDim 
+EloPlayer
+
+Pseudo-modèles / artefacts : 
+
+(Saison-x)*EloSTD (On est meilleurs en fin de saison)
+Valeur Marchande des équipes (pour elo debut saison)
+Biais Sentimentaux pour chaque équipe
+Suivi Elo équipes online ?
