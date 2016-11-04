@@ -7,7 +7,8 @@ Modèles :
 EloSTDBasic 
 EloSTD (Current)
 EloSplit ? / EloMultiDim 
-EloPlayer
+EloByPlayer (Many datas)
+MarkovChain (Many many datas)
 
 Pseudo-modèles / artefacts : 
 
