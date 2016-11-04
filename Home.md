@@ -4,7 +4,7 @@ Le "elosplit" est-il compris dans le multidimElo ? Les coder quand meme ?
 
 Modèles :
 
-EloSTDBasic \n
+EloSTDBasic 
 EloSTD (Current)
 EloSplit ? / EloMultiDim 
 EloPlayer
