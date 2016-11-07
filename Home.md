@@ -12,6 +12,8 @@ MarkovChain (Many many datas)
 
 Pseudo-modèles / artefacts : 
 
+"Je veux égaliser" -> Stats sur les buts etc
+Importance des matchs !
 (Saison-x)*EloSTD (On est meilleurs en fin de saison)
 Valeur Marchande des équipes (pour elo debut saison)
 Biais Sentimentaux pour chaque équipe
