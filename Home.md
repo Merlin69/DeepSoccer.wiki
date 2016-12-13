@@ -1,3 +1,5 @@
+get prediction, prédire ce qu'on veut prédire, actuellement ty'a "res", mais rajouter dans l'interface une fonction qui est la liste de ce qu'on peut prédire, puis rajouter une fonctyion qui itere sur tout ce qu'on peut prédire
+
 vuqu'on sait ce qu'on va use dans le modele comme feature, ne construire tous les obkets associés par rapport a ceux ci
 
 placeholder -> remplacement par ptython, ok si petit
