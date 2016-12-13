@@ -1,3 +1,6 @@
+placeholder -> remplacement par ptython, ok si petit
+variables -> ok si grand, on cré des grands trucs puis on choisi l'assign
+
 pouvoir rajouter une deature dynamiquement 'all features de get data"
 
 a chaque debut de saison, se baser sur les 20 premuers cotes des match des bookmakers afin de determiçner l'elo a priori
