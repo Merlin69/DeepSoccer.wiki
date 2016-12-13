@@ -1,3 +1,5 @@
+vuqu'on sait ce qu'on va use dans le modele comme feature, ne construire tous les obkets associés par rapport a ceux ci
+
 placeholder -> remplacement par ptython, ok si petit
 variables -> ok si grand, on cré des grands trucs puis on choisi l'assign
 
