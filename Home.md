@@ -1,3 +1,5 @@
+a chaque debut de saison, se baser sur les 20 premuers cotes des match des bookmakers afin de determiçner l'elo a priori
+
 par semaine
 
 par jour ca semble trop chaud (ca doçit ,evessiter poeins de trucs chaud numero du match par equipe vs quelle etc)
