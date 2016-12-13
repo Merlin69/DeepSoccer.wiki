@@ -1,3 +1,5 @@
+pouvoir rajouter une deature dynamiquement 'all features de get data"
+
 a chaque debut de saison, se baser sur les 20 premuers cotes des match des bookmakers afin de determiçner l'elo a priori
 
 par semaine
